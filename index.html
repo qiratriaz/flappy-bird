@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flappy Bird Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1 class="game-title">🐦 Flappy Bird 🐦</h1>
+    <p class="instructions">Press SPACE, UP ARROW, or click/tap to flap! Avoid the pipes and try to get the highest score!</p>
+    
+    <canvas id="board"></canvas>
+    
+    <!-- Audio controls -->
+    <div class="audio-controls">
+        <button onclick="toggleMusic()">🎵 Music</button>
+        <button onclick="toggleSound()">🔊 Sound</button>
+    </div>
+    
+    <!-- Audio elements for enhanced sound experience -->
+    <audio id="bgMusic" src="bgMusic.mp3" loop></audio>
+    <audio id="flapSound" src="flap.mp3"></audio>
+    <audio id="scoreSound" src="score.mp3"></audio>
+    <audio id="gameOverSound" src="gameover.mp3"></audio>
+    
+    <script src="script.js"></script>
+</body>
+</html>
